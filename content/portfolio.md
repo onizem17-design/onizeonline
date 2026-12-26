@@ -3,8 +3,8 @@ description: Published content and results by Onize Muhammed — SaaS content
   writer and AI visibility strategist.
 hero_eyebrow: Portfolio
 hero_headline: ""
-hero_sub: I’m Onize, a SaaS, AI, and technical content writer with 3+ years of
-  experience and 200+ published articles.
+hero_sub: I’m Onize, a SaaS, AI, and technical content writer with 4+ years of
+  experience and 300+ published articles.
 byline_note: All samples here were written by me. Some were ghostwritten and
   published under client or editorial bylines.
 show_subject_filters: true
